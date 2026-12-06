@@ -6,6 +6,9 @@
   <img src="public/images/og-image.png" alt="banner">
 </div>
 
+> [!IMPORTANT]
+> 《电教委员指南》网站已迁移至 https://www.cnel.top ，本仓库所有内容仅作留档。
+
 CN-e-learning 是一个专注于帮助电教委员提升工作能力的指南项目。本指南由顶尖电教委编撰，内容涵盖多种计算机知识、错误应对方法等，旨在助力每一位电教委员成为优秀的技术支持角色。
 
 > 本仓库存放 CNEL 网站源码，使用 Nuxt 4 框架。详细指南请访问[语雀](https://smartteachcn.yuque.com/zpgkmv/cnel)。
